@@ -15,7 +15,7 @@
 <script setup lang="ts">
 import { RouterLink, RouterView } from 'vue-router'
 import { IonIcon } from '@ionic/vue'
-import { leafOutline, gridOutline, restaurantOutline, barbellOutline, timerOutline, footstepsOutline, moonOutline, sparklesOutline, settingsOutline, flameOutline, ellipsisHorizontal, notificationsOutline } from 'ionicons/icons'
-const nav = [{ label: 'Dashboard', to: '/', icon: gridOutline }, { label: 'Food diary', to: '/diary', icon: restaurantOutline }, { label: 'Weight & progress', to: '/progress', icon: barbellOutline }, { label: 'Fasting', to: '/fasting', icon: timerOutline }, { label: 'Activity & steps', to: '/activity', icon: footstepsOutline }, { label: 'Sleep', to: '/sleep', icon: moonOutline }, { label: 'Insights', to: '/insights', icon: sparklesOutline }, { label: 'Settings', to: '/settings', icon: settingsOutline }]
-const mobileNav = nav.slice(0, 5)
+import { leafOutline, gridOutline, restaurantOutline, scaleOutline, timerOutline, footstepsOutline, moonOutline, sparklesOutline, settingsOutline, flameOutline, ellipsisHorizontal, notificationsOutline, wineOutline } from 'ionicons/icons'
+const nav = [{ label: 'Dashboard', to: '/', icon: gridOutline }, { label: 'Food diary', to: '/diary', icon: restaurantOutline }, { label: 'Alcohol', to: '/alcohol', icon: wineOutline }, { label: 'Weight & progress', to: '/progress', icon: scaleOutline }, { label: 'Fasting', to: '/fasting', icon: timerOutline }, { label: 'Activity & steps', to: '/activity', icon: footstepsOutline }, { label: 'Sleep', to: '/sleep', icon: moonOutline }, { label: 'Insights', to: '/insights', icon: sparklesOutline }, { label: 'Settings', to: '/settings', icon: settingsOutline }]
+const mobileNav = nav.filter(item => ['/', '/diary', '/alcohol', '/progress', '/insights'].includes(item.to))
 </script>

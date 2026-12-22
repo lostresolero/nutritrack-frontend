@@ -3,11 +3,11 @@
 import { computed } from 'vue'
 import { RouterLink } from 'vue-router'
 import { IonIcon } from '@ionic/vue'
-import { barbellOutline, timerOutline, footstepsOutline, moonOutline, sparklesOutline, settingsOutline, arrowForwardOutline } from 'ionicons/icons'
+import { scaleOutline, timerOutline, footstepsOutline, moonOutline, sparklesOutline, settingsOutline, arrowForwardOutline } from 'ionicons/icons'
 
 const props = defineProps<{ section: string }>()
 const titles: Record<string, string> = { progress: 'Weight & progress', fasting: 'Fasting', activity: 'Activity & steps', sleep: 'Sleep', insights: 'Insights & recommendations', settings: 'Settings' }
-const icons: Record<string, typeof moonOutline> = { progress: barbellOutline, fasting: timerOutline, activity: footstepsOutline, sleep: moonOutline, insights: sparklesOutline, settings: settingsOutline }
+const icons: Record<string, typeof moonOutline> = { progress: scaleOutline, fasting: timerOutline, activity: footstepsOutline, sleep: moonOutline, insights: sparklesOutline, settings: settingsOutline }
 const title = computed(() => titles[props.section] || 'Your wellbeing')
 const icon = computed(() => icons[props.section] || sparklesOutline)
 </script>
