@@ -1,0 +1,12 @@
+{
+  "name": "nutritrack-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vue-tsc -b && vite build", "preview": "vite preview" },
+  "dependencies": {
+    "@capacitor/android": "^6.2.1", "@capacitor/core": "^6.2.1", "@capacitor/ios": "^6.2.1", "@ionic/vue": "^8.4.3",
+    "axios": "^1.7.9", "chart.js": "^4.4.7", "ionicons": "^7.4.0", "pinia": "^2.3.0", "vue": "^3.5.13", "vue-router": "^4.5.0"
+  },
+  "devDependencies": { "@capacitor/cli": "^6.2.1", "@vitejs/plugin-vue": "^5.2.1", "typescript": "~5.7.2", "vite": "^6.0.7", "vue-tsc": "^2.2.0" }
+}

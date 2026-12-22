@@ -1,0 +1,4 @@
+import axios from 'axios'
+
+// Shared transport only. Endpoint methods are added as backend contracts become available.
+export const apiClient = axios.create({ baseURL: import.meta.env.VITE_API_BASE_URL || '/api/v1', timeout: 15000, headers: { Accept: 'application/json' } })
